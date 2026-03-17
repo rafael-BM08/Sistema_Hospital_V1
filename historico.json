@@ -1,0 +1,12 @@
+[
+  {
+    "nome": "Enrique",
+    "idade": 30,
+    "sintomas": "dor no peito",
+    "prioridade": 1,
+    "classificacao": "1 - URGENTE",
+    "hora_entrada": "17/03/2026 16:05:55",
+    "hora_atendimento": "17/03/2026 16:06:03",
+    "tempo_espera_segundos": 8
+  }
+]

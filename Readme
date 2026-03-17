@@ -1,0 +1,68 @@
+🏥 Simulador de Hospital — Fila de Atendimento por Prioridade
+Sistema de triagem hospitalar desenvolvido em Python que simula o atendimento de pacientes por nível de urgência, com cadastro, fila inteligente e histórico persistente em JSON.
+
+
+📋 Sobre o Projeto
+Este projeto foi desenvolvido como exercício prático de Python, aplicando conceitos de orientação a objetos, estruturas de dados e persistência de arquivos. O sistema replica a lógica de uma triagem real: pacientes não são atendidos por ordem de chegada, mas sim pela gravidade dos sintomas.
+
+✨ Funcionalidades
+
+Cadastro de pacientes com nome, idade e sintomas
+Classificação automática de prioridade com base nos sintomas informados
+Fila ordenada por urgência — empates são resolvidos por hora de chegada
+Atendimento do próximo paciente com cálculo do tempo de espera
+Histórico persistente salvo em historico.json (mantido entre execuções)
+Visualização da fila atual em tempo real
+
+
+🚦 Níveis de Prioridade
+NívelCódigoExemplos de Sintomas🔴 Urgente1dor no peito, desmaio, sangramento🟡 Moderado2febre alta, vômito, fratura🟢 Leve3qualquer outro sintoma
+
+O sistema detecta os sintomas por palavras-chave dentro do texto, então "dor no peito e tontura" é corretamente classificado como Urgente.
+
+
+🗂️ Estrutura do Projeto
+Hospital.py/
+│
+├── main.py           # Código principal com todas as classes e menu
+└── historico.json    # Gerado automaticamente após o primeiro atendimento
+
+
+🖥️ Exemplo de Uso
+
+Bem-vindo ao Hospital BORGES
+
+[1] Cadastrar novo paciente
+[2] Atender próximo paciente
+[3] Ver fila atual
+[4] Ver histórico de atendimentos
+[5] Sair
+
+escolha: 1
+
+ === CADASTRO ===
+
+Nome: Maria Silva
+Idade: 45
+Sintomas: dor no peito e tontura
+
+Maria Silva adicionada à fila!
+Prioridade: 1 - URGENTE
+
+
+
+🧠 Conceitos de Python Aplicados
+
+Classes e Objetos — Cadastro, FilaPrioridade, Historico, Hospital
+Orientação a Objetos — encapsulamento de responsabilidades por classe
+Listas e ordenação — list.sort() com lambda e chave composta
+Módulo datetime — registro e cálculo de tempo de espera
+Módulo json — persistência do histórico em arquivo
+Módulo os — verificação de existência de arquivo
+try/except — tratamento de erros na entrada do usuário
+f-strings — formatação de saída no terminal
+
+
+👤 Autor
+
+Desenvolvido por Rafael Borges !!
